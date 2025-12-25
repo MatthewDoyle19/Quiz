@@ -1,0 +1,82 @@
+[
+    {
+        "question": "What is the largest planet in our solar system?",
+        "options": ["Earth", "Jupiter", "Mars"],
+        "answer": "Jupiter"
+    },
+    {
+        "question": "Which language is primarily used for web development?",
+        "options": ["Python", "JavaScript", "C++"],
+        "answer": "JavaScript"
+    },
+    {
+        "question": "Who wrote the play 'Romeo and Juliet'?",
+        "options": ["William Shakespeare", "Mark Twain", "Jane Austen"],
+        "answer": "William Shakespeare"
+    },
+    {
+        "question": "What is the chemical symbol for water?",
+        "options": ["H2O", "O2", "CO2"],
+        "answer": "H2O"
+    },
+    {
+        "question": "Which country is famous for the pyramids?",
+        "options": ["Egypt", "Greece", "Italy"],
+        "answer": "Egypt"
+    },
+    {
+        "question": "What is the hardest natural substance on Earth?",
+        "options": ["Gold", "Diamond", "Iron"],
+        "answer": "Diamond"
+    },
+    {
+        "question": "Who painted the Mona Lisa?",
+        "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci"],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "question": "What is the capital of Japan?",
+        "options": ["Tokyo", "Kyoto", "Osaka"],
+        "answer": "Tokyo"
+    },
+    {
+        "question": "Which organ in the human body is responsible for pumping blood?",
+        "options": ["Liver", "Brain", "Heart"],
+        "answer": "Heart"
+    },
+    {
+        "question": "What is the smallest prime number?",
+        "options": ["0", "1", "2"],
+        "answer": "2"
+    },
+    {
+        "question": "Which element has the atomic number 1?",
+        "options": ["Oxygen", "Hydrogen", "Carbon"],
+        "answer": "Hydrogen"
+    },
+    {
+        "question": "What is the main ingredient in guacamole?",
+        "options": ["Tomato", "Avocado", "Onion"],
+        "answer": "Avocado"
+    },
+    {
+        "question": "Who is known as the 'Father of Computers'?",
+        "options": ["Alan Turing", "Charles Babbage", "Isaac Newton"],
+        "answer": "Charles Babbage"
+    },
+    {
+        "question": "What is the largest animal in the world?",
+        "options": ["Elephant", "Blue Whale", "Giraffe"],
+        "answer": "Blue Whale"
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Saturn"],
+        "answer": "Mars"
+    },
+    {
+        "question": "Who is the presdent of the United States as of 2025?",
+        "options": ["Joe Biden", "Donald Trump", "Kamala Harris"],
+        "answer": "Donald Trump"
+    }
+]

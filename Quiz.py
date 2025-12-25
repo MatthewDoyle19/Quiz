@@ -37,6 +37,8 @@ def run_quiz(questions):
     
     print(f"Your final score is: {score}/{len(questions)}")
     
+    print ("Thank you for playing the quiz!")
+    
         
 if __name__ == "__main__":
     run_quiz(questions)
